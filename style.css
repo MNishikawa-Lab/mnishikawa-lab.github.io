@@ -1,0 +1,100 @@
+
+/* 全体のデザイン */
+body {
+    font-family: Arial, "Hiragino Sans", sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 25px;
+    line-height: 1.8;
+}
+
+/* 研究室名 */
+header h1 {
+    font-size: 36px;
+    font-weight: normal;
+    margin: 0;
+    color: #222222;
+}
+
+/* 研究室名の下の説明 */
+header p {
+    color: #777777;
+    margin-top: 5px;
+}
+
+/* メニュー */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 30px;
+    padding: 15px 0;
+    border-top: 1px solid #dddddd;
+    border-bottom: 1px solid #dddddd;
+}
+
+nav a {
+    color: #444444;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #35658a;
+    text-decoration: underline;
+}
+
+/* ページの本文 */
+main {
+    min-height: 400px;
+    padding: 30px 0;
+}
+
+/* 見出し */
+h2 {
+    font-size: 25px;
+    font-weight: normal;
+    margin-top: 35px;
+    border-bottom: 1px solid #dddddd;
+    padding-bottom: 10px;
+}
+
+h3 {
+    font-size: 19px;
+    font-weight: normal;
+}
+
+/* リンク */
+a {
+    color: #35658a;
+}
+
+/* 写真 */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ページの最下部 */
+footer {
+    border-top: 1px solid #dddddd;
+    padding-top: 20px;
+    color: #888888;
+    font-size: 13px;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+    body {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav {
+        gap: 10px 20px;
+    }
+}
